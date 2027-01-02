@@ -4,7 +4,7 @@
 
 **Quas ADB Commander** is a portable dual-panel file manager for Windows that connects your PC with Android devices — Meta Quest headsets, phones and tablets — over ADB. Copy and move files between PC and Android, manage APK/XAPK/APKS packages and installed applications, browse and create archives, edit text files with syntax highlighting, inspect connected devices, take screenshots and verify transfers — all in one dark-themed window.
 
-**Version:** 1.14.4 · **Platform:** Windows 10/11 x64 · **License:** MIT
+**Version:** 1.14.5 · **Platform:** Windows 10/11 x64 · **License:** MIT
 
 **Languages:** English (this file) · [Русский](README.ru.md)
 
@@ -14,7 +14,9 @@
 
 Get the latest build from the [Releases](https://github.com/Varsett/QuasADBCommander/releases/latest) page.
 
-Release asset: `QuasADBCommander-1.14.4-win64.zip`
+Release asset: `QuasADBCommander-1.14.5-win64.zip`
+
+Starting with 1.14.5 the distribution is slim: unused Qt modules (QML/Quick/OpenGL/PDF/Network/SVG/VirtualKeyboard) and extra translation catalogs are excluded, reducing `_internal` from ~113 MB to ~61 MB.
 
 1. Download and extract the archive to any folder.
 2. Keep `QuasADBCommander.exe`, `_internal/` and `Tools/` together.

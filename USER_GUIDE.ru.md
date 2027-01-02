@@ -1,6 +1,6 @@
 # Quas ADB Commander — руководство пользователя
 
-**Версия:** 1.14.4 · **Платформа:** Windows 10/11 x64 · **Лицензия:** MIT
+**Версия:** 1.14.5 · **Платформа:** Windows 10/11 x64 · **Лицензия:** MIT
 
 [English User Guide](USER_GUIDE.md) · [README](README.ru.md) · [Releases](https://github.com/Varsett/QuasADBCommander/releases)
 
@@ -10,7 +10,7 @@ Quas ADB Commander — портативный двухпанельный фай�
 
 ## 1. Установка и первый запуск
 
-1. Скачайте `QuasADBCommander-1.14.4-win64.zip` со страницы [Releases](https://github.com/Varsett/QuasADBCommander/releases).
+1. Скачайте `QuasADBCommander-1.14.5-win64.zip` со страницы [Releases](https://github.com/Varsett/QuasADBCommander/releases).
 2. Распакуйте архив в папку с правами на запись. Сохраните структуру:
    - `QuasADBCommander.exe`
    - `_internal/`

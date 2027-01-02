@@ -1,6 +1,6 @@
 # Quas ADB Commander — User Guide
 
-**Version:** 1.14.4 · **Platform:** Windows 10/11 x64 · **License:** MIT
+**Version:** 1.14.5 · **Platform:** Windows 10/11 x64 · **License:** MIT
 
 [Русское руководство](USER_GUIDE.ru.md) · [README](README.md) · [Releases](https://github.com/Varsett/QuasADBCommander/releases)
 
@@ -10,7 +10,7 @@ Quas ADB Commander is a portable dual-panel file manager for Windows and Android
 
 ## 1. Installation and first launch
 
-1. Download `QuasADBCommander-1.14.4-win64.zip` from the [Releases](https://github.com/Varsett/QuasADBCommander/releases) page.
+1. Download `QuasADBCommander-1.14.5-win64.zip` from the [Releases](https://github.com/Varsett/QuasADBCommander/releases) page.
 2. Extract the archive to a folder where you have write access. Keep the structure:
    - `QuasADBCommander.exe`
    - `_internal/`
